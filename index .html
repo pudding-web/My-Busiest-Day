@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Busy Day Schedule</title>
+
+  <style>
+    /* style the whole table */
+    table {
+      width: 70%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #fafafa;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    /* style ALL table cells (td and th) */
+    td, th {
+      border: 1px solid #999;
+      padding: 14px 18px;
+      text-align: left;
+      font-size: 15px;
+    }
+
+    /* style the table headers */
+    thead th {
+      background-color: #2b3a67;
+      color: white;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* style ONE ROW (the "wake up" row) */
+    .first-row {
+      background-color: #fff8d9;
+      font-weight: bold;
+    }
+
+    /* style ONE COLUMN (the time column) */
+    .time-col {
+      width: 140px;
+      background-color: #eef2ff;
+      font-weight: 600;
+      color: #2b3a67;
+    }
+
+    /* optional: highlight lunch row for fun */
+    .food-row {
+      background-color: #e9fff0;
+    }
+
+    /* make last row stand out (crash/sleep) */
+    .end-row {
+      background-color: #f5e9ff;
+      font-style: italic;
+      color: #4a2a6d;
+    }
+
+    /* caption style (title of the table) */
+    caption {
+      caption-side: top;
+      padding: 10px;
+      font-size: 20px;
+      font-weight: 600;
+      color: #2b3a67;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <caption>My Busiest Day</caption>
+
+    <thead>
+      <tr>
+        <th class="time-col">Time</th>
+        <th>What I Was Doing</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr class="first-row">
+        <td class="time-col">6:30 AM</td>
+        <td>Wake up, panic about the day, check phone</td>
+      </tr>
+
+      <tr>
+        <td class="time-col">7:00 AM</td>
+        <td>Quick breakfast (eggs + toast) and get ready for school</td>
+      </tr>
+
+      <tr>
+        <td class="time-col">8:00 AM</td>
+        <td>School: Math review for quiz (trying to stay awake)</td>
+      </tr>
+
+      <tr>
+        <td class="time-col">10:15 AM</td>
+        <td>English class writing workshop, peer editing my paragraph</td>
+      </tr>
+
+      <tr class="food-row">
+        <td class="time-col">12:00 PM</td>
+        <td>Lunch with friends / complained about projects</td>
+      </tr>
+
+      <tr>
+        <td class="time-col">2:30 PM</td>
+        <td>Chem lab / finished worksheet / cleaned up spill that was “definitely not my fault”</td>
+      </tr>
+
+      <tr>
+        <td class="time-col">4:00 PM</td>
+        <td>Track practice: sprints + core workout</td>
+      </tr>
+
+      <tr>
+        <td class="time-col">6:00 PM</td>
+        <td>Home, shower, dinner, help with dishes</td>
+      </tr>
+
+      <tr>
+        <td class="time-col">7:30 PM</td>
+        <td>Homework: math problems, Spanish vocab, history reading</td>
+      </tr>
+
+      <tr class="end-row">
+        <td class="time-col">11:15 PM</td>
+        <td>Finally sleep (after “only one more video” and drawing for a bit)</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
